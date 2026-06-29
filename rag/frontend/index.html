@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Intelligence Assistant — MedQuAD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Watermark -->
+    <div class="watermark">Built by Hassan Mushtaq &middot; github.com/ghurki</div>
+
+    <!-- Main Workspace -->
+    <main class="app-container">
+        <div class="chat-widget">
+            <!-- Widget Header -->
+            <div class="widget-header">
+                <div class="header-left-widget">
+                    <div class="assistant-avatar-large">🤖</div>
+                    <div class="header-text-widget">
+                        <h1 class="header-title-widget">Clinical Intelligence Assistant</h1>
+
+                    </div>
+                </div>
+                <div class="header-right-widget">
+
+                    <div class="live-pill">
+                        <span class="live-pulse"></span>
+                        <span>Live</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat Area -->
+            <div id="chat-container"></div>
+
+            <!-- Input Form -->
+            <div class="input-container">
+                <div class="input-row">
+
+                    <textarea id="user-input" placeholder="Describe your concern or ask a question..."
+                        rows="1"></textarea>
+                    <button id="send-btn" class="circle-btn" title="Send (Enter)">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: white;">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                    <button id="stop-btn" class="circle-btn" style="display: none;" title="Stop">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="color: white;">
+                            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-hint">
+                    Powered by MedQuAD &middot; GPT-4o-mini &middot; Supabase Vector DB
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
